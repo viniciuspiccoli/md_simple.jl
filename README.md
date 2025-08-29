@@ -2,6 +2,28 @@
 
 [![Build Status](https://github.com/viniciuspiccoli/md_simple.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/viniciuspiccoli/md_simple.jl/actions/workflows/CI.yml?query=branch%3Amain)
 
+
+
+---- https://www.sciencedirect.com/science/article/pii/S0167732225010773?ref=pdf_download&fr=RR-2&rr=976c736599dd1f4b
+
+## 📖 Sobre o Projeto
+
+`md_simple.jl` é uma implementação simples de dinâmica molecular (DM) em Julia, projetada para servir como uma ferramenta de estudo para os fundamentos da mecânica estatística e da termodinâmica de soluções. 
+
+
+### 1. Instalação
+
+O pacote pode ser instalado diretamente a partir do repositório do GitHub. Abra o REPL do Julia, pressione `]` para entrar no modo de gerenciamento de pacotes e digite:
+
+```julia
+pkg> add [https://github.com/viniciuspiccoli/md_simple.jl](https://github.com/viniciuspiccoli/md_simple.jl)
+
+
+
+
+
+
+
 #### in progress
 
 to run the code:
